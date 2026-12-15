@@ -9,7 +9,7 @@ def mul(a,b):
     print(ans)
 def div(a,b):
     if b == 0:
-        print("Error: Cannot divide by zero.")
+        print(f"Error: Cannot divide by zero, so {b}/{a} is {b/a}")
     else:
         ans = a/b
         print(ans)
@@ -27,20 +27,20 @@ while True:
         print("Must enter a number ")
 while True:
     try:
-        op = int(input("What would you like to do with these numbers:\n"
+        operation = int(input("What would you like to do with these numbers:\n"
                         "1. Addition\n"
                         "2. Subtraction\n"
                         "3. Multiplication\n"
                         "4. Division\n"
                         "Just enter the number "))
-        while op < 1 or op > 4:
-            op = int(input("Must enter a number from the operations "))
+        while operation < 1 or operation > 4:
+            operation = int(input("Must enter a number from the operations "))
         break
     except ValueError: 
         print("Must enter a number from the operations ")
-if op == 1:
+if operation == 1:
     add(a,b)
-elif op == 2:
+elif operation == 2:
     while True:
         try:
             order = int(input(f"1. {a}-{b} or 2. {b}-{a}? "))
@@ -53,9 +53,9 @@ elif op == 2:
             break
         except ValueError:
             print("Enter a number from the order list ")
-elif op == 3:
+elif operation == 3:
     mul(a,b)
-elif op == 4:
+elif operation == 4:
     while True:
             try:
                 order = int(input(f"1. {a}/{b} or 2. {b}/{a}? "))
