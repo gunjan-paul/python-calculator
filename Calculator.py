@@ -9,7 +9,7 @@ def mul(a,b):
     print(ans)
 def div(a,b):
     if b == 0:
-        print(f"Error: Cannot divide by zero, so {b}/{a} is {b/a}")
+        print("Error: Cannot divide by zero.")
     else:
         ans = a/b
         print(ans)
@@ -62,9 +62,9 @@ elif operation == 4:
                 while order < 1 or order > 2:
                     order = int(input("Enter a number from the order list "))
                 if order == 1:
-                        div(a,b)
+                    div(a,b)
                 elif order == 2:
-                        div(b,a)
+                    div(b,a)
                 break
             except ValueError:
                 print("Enter a number from the order list ")
