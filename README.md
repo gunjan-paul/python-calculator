@@ -15,6 +15,12 @@ A simple command-line calculator written in Python.
 - Functions
 - User Input
 - Conditional Statements
+- Variables and Data Types
+- While Loops and Nested Loops
+- Exception Handling
+- Input Validation 
+- Type Conversion
+- String Methods
 
 ## About
 
